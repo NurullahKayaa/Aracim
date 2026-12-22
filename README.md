@@ -85,3 +85,5 @@ Sonraki aşamada [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/) REST servisiyle m
 
 [Flutter](https://flutter.dev/), [Dart](https://dart.dev/), [sqflite](https://pub.dev/packages/sqflite), [shared_preferences](https://pub.dev/packages/shared_preferences) ve [image_picker](https://pub.dev/packages/image_picker) kullanılmıştır. Ekran planı, ilk kaynak kod ve test taslakları OpenAI ChatGPT / Codex desteğiyle hazırlanmıştır. Örnek araç ve işlem bilgileri kurgusaldır.
 
+Proje geliştiricisi: Emre Oğlakcı 
+Proje geliştiricisi: Muhammed Nurullah Kaya
